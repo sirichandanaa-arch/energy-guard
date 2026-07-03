@@ -1,0 +1,6 @@
+{
+  "name": "Energy Guard",
+  "description": "AI-Powered Campus Energy Intelligence Platform using the UNICON dataset to monitor consumption, detect anomalies, forecast demand, and provide AI recommendations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
